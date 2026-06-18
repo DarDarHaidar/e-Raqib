@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.example.e_raqib.app-mergeDebugResources-38:/layout/fragment_home.xml",
+        "source": "com.example.e_raqib.app-main-41:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "com.example.e_raqib.app-mergeDebugResources-38:/layout/fragment_add_transaction.xml",
+        "source": "com.example.e_raqib.app-main-41:/layout/fragment_add_transaction.xml"
+    },
+    {
+        "merged": "com.example.e_raqib.app-mergeDebugResources-38:/layout/activity_main.xml",
+        "source": "com.example.e_raqib.app-main-41:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.e_raqib.app-mergeDebugResources-38:/layout/activity_login.xml",
+        "source": "com.example.e_raqib.app-main-41:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.e_raqib.app-mergeDebugResources-38:/layout/item_transaction.xml",
+        "source": "com.example.e_raqib.app-main-41:/layout/item_transaction.xml"
+    },
+    {
+        "merged": "com.example.e_raqib.app-mergeDebugResources-38:/layout/dialog_filter.xml",
+        "source": "com.example.e_raqib.app-main-41:/layout/dialog_filter.xml"
+    },
+    {
+        "merged": "com.example.e_raqib.app-mergeDebugResources-38:/layout/activity_admin_login.xml",
+        "source": "com.example.e_raqib.app-main-41:/layout/activity_admin_login.xml"
+    },
+    {
+        "merged": "com.example.e_raqib.app-mergeDebugResources-38:/layout/fragment_history.xml",
+        "source": "com.example.e_raqib.app-main-41:/layout/fragment_history.xml"
+    }
+]

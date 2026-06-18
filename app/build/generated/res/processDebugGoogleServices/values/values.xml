@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">711368848428</string>
+    <string name="google_api_key" translatable="false">AIzaSyBk8M7Jkduh2RKW-_o6gNwhnSBN9wIq8hA</string>
+    <string name="google_app_id" translatable="false">1:711368848428:android:f357a7ca2f7dc772f28d89</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBk8M7Jkduh2RKW-_o6gNwhnSBN9wIq8hA</string>
+    <string name="google_storage_bucket" translatable="false">e-raqib.firebasestorage.app</string>
+    <string name="project_id" translatable="false">e-raqib</string>
+</resources>

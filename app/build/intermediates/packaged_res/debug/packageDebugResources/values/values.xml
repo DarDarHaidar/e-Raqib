@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_grey">#F5F5F5</color>
+    <color name="blue_saldo">#1565C0</color>
+    <color name="card_shadow">#1A000000</color>
+    <color name="expense_red">#D32F2F</color>
+    <color name="green_dark">#1B5E20</color>
+    <color name="green_light">#4CAF50</color>
+    <color name="green_primary">#2E7D32</color>
+    <color name="income_green">#388E3C</color>
+    <color name="orange_cash">#E65100</color>
+    <color name="purple_bank">#7B1FA2</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">e-Raqib</string>
+    <string name="app_tagline">Sistem pencatatan keuangan yang transparan</string>
+    <string name="bank">Bank</string>
+    <string name="belum_ada_transaksi">Belum ada transaksi</string>
+    <string name="beranda">Beranda</string>
+    <string name="cash">Cash</string>
+    <string name="ekspor_excel">Ekspor Excel</string>
+    <string name="filter_bulanan">Bulanan</string>
+    <string name="filter_harian">Harian</string>
+    <string name="filter_laporan">Filter Laporan</string>
+    <string name="filter_semua">Semua Transaksi</string>
+    <string name="format_transaksi">%d transaksi</string>
+    <string name="gcm_defaultSenderId" translatable="false">711368848428</string>
+    <string name="google_api_key" translatable="false">AIzaSyBk8M7Jkduh2RKW-_o6gNwhnSBN9wIq8hA</string>
+    <string name="google_app_id" translatable="false">1:711368848428:android:f357a7ca2f7dc772f28d89</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBk8M7Jkduh2RKW-_o6gNwhnSBN9wIq8hA</string>
+    <string name="google_storage_bucket" translatable="false">e-raqib.firebasestorage.app</string>
+    <string name="hint_deskripsi">Deskripsi transaksi...</string>
+    <string name="jumlah_rp">Jumlah (Rp)</string>
+    <string name="kategori">Kategori</string>
+    <string name="keterangan">Keterangan</string>
+    <string name="lihat_semua">Lihat Semua</string>
+    <string name="login_admin">Login sebagai Admin</string>
+    <string name="login_admin_desc">Akses penuh untuk mengelola keuangan</string>
+    <string name="login_guest">Masuk sebagai Guest</string>
+    <string name="login_guest_desc">Lihat laporan keuangan (read-only)</string>
+    <string name="metode_pembayaran">Metode Pembayaran</string>
+    <string name="mode_admin">Mode Admin</string>
+    <string name="mode_guest">Mode Guest</string>
+    <string name="nol_transaksi">0 transaksi</string>
+    <string name="pemasukan">↗ Pemasukan</string>
+    <string name="pengeluaran">↘ Pengeluaran</string>
+    <string name="project_id" translatable="false">e-raqib</string>
+    <string name="riwayat">Riwayat</string>
+    <string name="riwayat_transaksi">Riwayat Transaksi</string>
+    <string name="rp_nol">Rp 0</string>
+    <string name="saldo_bank">💳  Saldo Bank</string>
+    <string name="saldo_cash">💵  Saldo Cash</string>
+    <string name="simpan_transaksi">💾  Simpan Transaksi</string>
+    <string name="tambah_transaksi">Tambah Transaksi</string>
+    <string name="tanggal">Tanggal</string>
+    <string name="terapkan_filter">Terapkan Filter</string>
+    <string name="total_saldo">📋  Total Saldo</string>
+    <string name="transaksi_terbaru">Transaksi Terbaru</string>
+    <style name="CardStyle" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">12dp</item>
+    </style>
+    <style name="GreenButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/green_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+    <style name="OutlineButton" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/green_primary</item>
+        <item name="android:textColor">@color/green_primary</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+    <style name="Theme.ERaqib" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorPrimaryVariant">@color/green_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/green_light</item>
+        <item name="android:windowBackground">@color/background_grey</item>
+        <item name="android:statusBarColor">@color/green_dark</item>
+    </style>
+</resources>

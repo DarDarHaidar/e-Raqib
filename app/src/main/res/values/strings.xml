@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">e-Raqib</string>
+    <string name="app_tagline">Sistem pencatatan keuangan yang transparan</string>
+
+    <!-- Login -->
+    <string name="login_admin">Login sebagai Admin</string>
+    <string name="login_admin_desc">Akses penuh untuk mengelola keuangan</string>
+    <string name="login_guest">Masuk sebagai Guest</string>
+    <string name="login_guest_desc">Lihat laporan keuangan (read-only)</string>
+
+    <!-- Mode -->
+    <string name="mode_admin">Mode Admin</string>
+    <string name="mode_guest">Mode Guest</string>
+
+    <!-- Dashboard -->
+    <string name="total_saldo">📋  Total Saldo</string>
+    <string name="saldo_bank">💳  Saldo Bank</string>
+    <string name="saldo_cash">💵  Saldo Cash</string>
+    <string name="pemasukan">↗ Pemasukan</string>
+    <string name="pengeluaran">↘ Pengeluaran</string>
+    <string name="transaksi_terbaru">Transaksi Terbaru</string>
+    <string name="lihat_semua">Lihat Semua</string>
+    <string name="rp_nol">Rp 0</string>
+
+    <!-- Navigasi -->
+    <string name="beranda">Beranda</string>
+    <string name="riwayat">Riwayat</string>
+
+    <!-- Transaksi -->
+    <string name="belum_ada_transaksi">Belum ada transaksi</string>
+    <string name="tambah_transaksi">Tambah Transaksi</string>
+    <string name="simpan_transaksi">💾  Simpan Transaksi</string>
+    <string name="riwayat_transaksi">Riwayat Transaksi</string>
+    <string name="format_transaksi">%d transaksi</string>
+    <string name="nol_transaksi">0 transaksi</string>
+
+    <!-- Form -->
+    <string name="metode_pembayaran">Metode Pembayaran</string>
+    <string name="cash">Cash</string>
+    <string name="bank">Bank</string>
+    <string name="tanggal">Tanggal</string>
+    <string name="jumlah_rp">Jumlah (Rp)</string>
+    <string name="kategori">Kategori</string>
+    <string name="keterangan">Keterangan</string>
+    <string name="hint_deskripsi">Deskripsi transaksi...</string>
+
+    <!-- Filter -->
+    <string name="filter_laporan">Filter Laporan</string>
+    <string name="ekspor_excel">Ekspor Excel</string>
+    <string name="terapkan_filter">Terapkan Filter</string>
+    <string name="filter_semua">Semua Transaksi</string>
+    <string name="filter_harian">Harian</string>
+    <string name="filter_bulanan">Bulanan</string>
+</resources>

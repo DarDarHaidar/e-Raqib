@@ -1,0 +1,626 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:2:1-29:12
+INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:2:1-29:12
+INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:2:1-29:12
+INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:2:1-29:12
+MERGED from [androidx.databinding:viewbinding:8.5.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e9194264ae780e2eb32f52fde7f927bd\workspace\transformed\jetified-viewbinding-8.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfe9ddda8f0bd20207230cd0b3c8734f\workspace\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\05e9a3d3bcb7b75b0ea088bec21fb037\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bdac216ffba7fb31d2c8565d08c4fca3\workspace\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\99654f850018b56d876b23e00d73e867\workspace\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\283f63528b342505f6eba9f7e2609a0c\workspace\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:2:1-17:12
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:2:1-26:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\8c4d3f06a7c1b9384efecc6cd87e1e6c\workspace\transformed\jetified-firebase-appcheck-interop-17.0.0\AndroidManifest.xml:15:1-25:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f93c5bad64ce42bdbc58b114d6410c4d\workspace\transformed\jetified-firebase-database-collection-18.0.1\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\d20935baf3e7e82cd9a17050889bb3f2\workspace\transformed\jetified-credentials-1.2.0-rc01\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6cbce99d591d94f3c39978ae5cf1d9b8\workspace\transformed\jetified-play-services-auth-api-phone-18.0.2\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6feb2d2e69c8e3cac8091beb1da6aca1\workspace\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\551b32cc77c31e1689f53957ed651fa7\workspace\transformed\jetified-play-services-auth-base-18.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b9b2dd66e30dcb293756898efdcd96e8\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\50a8732ef321f432002572fc9a6dc308\workspace\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\91059272f1f3e78d171b4cdfaa511d29\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\821bd3a0b35fd1086c2fa54708aacfd3\workspace\transformed\jetified-integrity-1.2.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\4da7257a6ab4a8ce7610efd9dad7a0c0\workspace\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\95c03f45d40d5621040bc42c73e1561e\workspace\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\c8433182717413f4b6d5177368b89532\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\43e3385ec9db81bb7dee0bdd7e05e553\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bc1d7cf069218affc5d10cc1a1c7b3cc\workspace\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\699a91b68497c970093b1a20664b9a2f\workspace\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ab3afe75db4ad010c8b80a8be73bd42a\workspace\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\52d418aacbfad40e9bd799adceb0e5ef\workspace\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\d96a50c1c130297384753415748e3310\workspace\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\de38d2466c83a0db52079f7ec0f7430d\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f07374df6930ccd5c907b0c562c602a1\workspace\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\2c967abed4c201f9256da5be290bc6a8\workspace\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7c80d3b7df5566ce576a0338af959149\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\3fe94118d795df08a9e7a541a9576a9a\workspace\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\8a00ff5c317b6998ebf4a5d05ae707b5\workspace\transformed\jetified-activity-1.9.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f675c27c019e624c0c86a38eb6c785f5\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\07479988c9551d738408c9e893a9896c\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6ab94f5f36c94642a604db814d9871ea\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\fbff27b60ae620396857c656985dda41\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\5d203185fbf774a061f049b7cefc8b17\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\4fd4d6544797aa23538fb67120971652\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ae8cfc7576afec44db139d7fccc1373a\workspace\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\33a3f795756b0697d64a2ec27e403353\workspace\transformed\browser-1.4.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\0866f77bed04249c9ee55af4d40c95bd\workspace\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\5796bca3994bf29f391e912472630bbe\workspace\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ccaf4bf782f3388b9d32ded967df0240\workspace\transformed\jetified-googleid-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\2ccf38031671e049f0c85052af629461\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ecddfa81fed2d23521ca6c3a5c4967f1\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\47064b7b3b8012cca14fcba311f6e004\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\cec19544da5666f873d40646a31ee748\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\db9e4e91c11b7dea484ed26e6ecf03f9\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\1e54d6bdce08690cb5f37ee11a6fd6ac\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a3089458e9884148bb07cdf3041b7\workspace\transformed\jetified-firebase-components-18.0.0\AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f99d3ff133f91f7ee88c9037e8587e5b\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\92ce54064b25447d9cd813da40c4c3b4\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\d355f83afba51c60299d74210541bca7\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e453ee8c3f3829225f11cb30bd66eb99\workspace\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\fcd3e6cfdf75ebf7946b0bb0936ba8c3\workspace\transformed\jetified-grpc-android-1.57.2\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\55deb4399338a16313104454642f43dd\workspace\transformed\jetified-protolite-well-known-types-18.0.0\AndroidManifest.xml:2:1-11:12
+	package
+		INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:4:5-5:37
+	android:maxSdkVersion
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:5:9-35
+	android:name
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:4:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:6:5-79
+	android:name
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:6:22-77
+application
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:8:5-28:19
+INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:8:5-28:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfe9ddda8f0bd20207230cd0b3c8734f\workspace\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfe9ddda8f0bd20207230cd0b3c8734f\workspace\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\05e9a3d3bcb7b75b0ea088bec21fb037\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\05e9a3d3bcb7b75b0ea088bec21fb037\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:9:5-20
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:7:5-15:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:13:5-24:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\8c4d3f06a7c1b9384efecc6cd87e1e6c\workspace\transformed\jetified-firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\8c4d3f06a7c1b9384efecc6cd87e1e6c\workspace\transformed\jetified-firebase-appcheck-interop-17.0.0\AndroidManifest.xml:23:5-20
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6feb2d2e69c8e3cac8091beb1da6aca1\workspace\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6feb2d2e69c8e3cac8091beb1da6aca1\workspace\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b9b2dd66e30dcb293756898efdcd96e8\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b9b2dd66e30dcb293756898efdcd96e8\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\50a8732ef321f432002572fc9a6dc308\workspace\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\50a8732ef321f432002572fc9a6dc308\workspace\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\821bd3a0b35fd1086c2fa54708aacfd3\workspace\transformed\jetified-integrity-1.2.0\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\821bd3a0b35fd1086c2fa54708aacfd3\workspace\transformed\jetified-integrity-1.2.0\AndroidManifest.xml:5:5-6:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\2c967abed4c201f9256da5be290bc6a8\workspace\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\2c967abed4c201f9256da5be290bc6a8\workspace\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7c80d3b7df5566ce576a0338af959149\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7c80d3b7df5566ce576a0338af959149\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\47064b7b3b8012cca14fcba311f6e004\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\47064b7b3b8012cca14fcba311f6e004\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\1e54d6bdce08690cb5f37ee11a6fd6ac\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\1e54d6bdce08690cb5f37ee11a6fd6ac\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:13:9-35
+	android:label
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:11:9-41
+	android:roundIcon
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:12:9-54
+	android:icon
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:10:9-43
+	android:allowBackup
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:9:9-35
+	android:theme
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:14:9-44
+activity#com.example.e_raqib.LoginActivity
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:16:9-23:20
+	android:exported
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:18:13-36
+	android:name
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:17:13-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:19:13-22:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:20:17-69
+	android:name
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:20:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:21:17-77
+	android:name
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:21:27-74
+activity#com.example.e_raqib.AdminLoginActivity
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:25:9-80
+	android:exported
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:25:54-78
+	android:name
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:25:19-53
+activity#com.example.e_raqib.MainActivity
+ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:26:9-74
+	android:exported
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:26:48-72
+	android:name
+		ADDED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml:26:19-47
+uses-sdk
+INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.5.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e9194264ae780e2eb32f52fde7f927bd\workspace\transformed\jetified-viewbinding-8.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.5.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e9194264ae780e2eb32f52fde7f927bd\workspace\transformed\jetified-viewbinding-8.5.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfe9ddda8f0bd20207230cd0b3c8734f\workspace\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfe9ddda8f0bd20207230cd0b3c8734f\workspace\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\05e9a3d3bcb7b75b0ea088bec21fb037\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\05e9a3d3bcb7b75b0ea088bec21fb037\workspace\transformed\constraintlayout-2.1.4\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bdac216ffba7fb31d2c8565d08c4fca3\workspace\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bdac216ffba7fb31d2c8565d08c4fca3\workspace\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\99654f850018b56d876b23e00d73e867\workspace\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\99654f850018b56d876b23e00d73e867\workspace\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\283f63528b342505f6eba9f7e2609a0c\workspace\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\283f63528b342505f6eba9f7e2609a0c\workspace\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\8c4d3f06a7c1b9384efecc6cd87e1e6c\workspace\transformed\jetified-firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\8c4d3f06a7c1b9384efecc6cd87e1e6c\workspace\transformed\jetified-firebase-appcheck-interop-17.0.0\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f93c5bad64ce42bdbc58b114d6410c4d\workspace\transformed\jetified-firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f93c5bad64ce42bdbc58b114d6410c4d\workspace\transformed\jetified-firebase-database-collection-18.0.1\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\d20935baf3e7e82cd9a17050889bb3f2\workspace\transformed\jetified-credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\d20935baf3e7e82cd9a17050889bb3f2\workspace\transformed\jetified-credentials-1.2.0-rc01\AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6cbce99d591d94f3c39978ae5cf1d9b8\workspace\transformed\jetified-play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6cbce99d591d94f3c39978ae5cf1d9b8\workspace\transformed\jetified-play-services-auth-api-phone-18.0.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6feb2d2e69c8e3cac8091beb1da6aca1\workspace\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6feb2d2e69c8e3cac8091beb1da6aca1\workspace\transformed\jetified-play-services-fido-20.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\551b32cc77c31e1689f53957ed651fa7\workspace\transformed\jetified-play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\551b32cc77c31e1689f53957ed651fa7\workspace\transformed\jetified-play-services-auth-base-18.0.4\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b9b2dd66e30dcb293756898efdcd96e8\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b9b2dd66e30dcb293756898efdcd96e8\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:18:5-43
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\50a8732ef321f432002572fc9a6dc308\workspace\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\50a8732ef321f432002572fc9a6dc308\workspace\transformed\jetified-firebase-auth-interop-20.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:19:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\91059272f1f3e78d171b4cdfaa511d29\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\91059272f1f3e78d171b4cdfaa511d29\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\821bd3a0b35fd1086c2fa54708aacfd3\workspace\transformed\jetified-integrity-1.2.0\AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.2.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\821bd3a0b35fd1086c2fa54708aacfd3\workspace\transformed\jetified-integrity-1.2.0\AndroidManifest.xml:4:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\4da7257a6ab4a8ce7610efd9dad7a0c0\workspace\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\4da7257a6ab4a8ce7610efd9dad7a0c0\workspace\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\95c03f45d40d5621040bc42c73e1561e\workspace\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\95c03f45d40d5621040bc42c73e1561e\workspace\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\c8433182717413f4b6d5177368b89532\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\c8433182717413f4b6d5177368b89532\workspace\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\43e3385ec9db81bb7dee0bdd7e05e553\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\43e3385ec9db81bb7dee0bdd7e05e553\workspace\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bc1d7cf069218affc5d10cc1a1c7b3cc\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bc1d7cf069218affc5d10cc1a1c7b3cc\workspace\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\699a91b68497c970093b1a20664b9a2f\workspace\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\699a91b68497c970093b1a20664b9a2f\workspace\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ab3afe75db4ad010c8b80a8be73bd42a\workspace\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ab3afe75db4ad010c8b80a8be73bd42a\workspace\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\52d418aacbfad40e9bd799adceb0e5ef\workspace\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\52d418aacbfad40e9bd799adceb0e5ef\workspace\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\d96a50c1c130297384753415748e3310\workspace\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\d96a50c1c130297384753415748e3310\workspace\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\de38d2466c83a0db52079f7ec0f7430d\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\de38d2466c83a0db52079f7ec0f7430d\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f07374df6930ccd5c907b0c562c602a1\workspace\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f07374df6930ccd5c907b0c562c602a1\workspace\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\2c967abed4c201f9256da5be290bc6a8\workspace\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\2c967abed4c201f9256da5be290bc6a8\workspace\transformed\jetified-play-services-tasks-18.1.0\AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7c80d3b7df5566ce576a0338af959149\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7c80d3b7df5566ce576a0338af959149\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\3fe94118d795df08a9e7a541a9576a9a\workspace\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\3fe94118d795df08a9e7a541a9576a9a\workspace\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\8a00ff5c317b6998ebf4a5d05ae707b5\workspace\transformed\jetified-activity-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\8a00ff5c317b6998ebf4a5d05ae707b5\workspace\transformed\jetified-activity-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f675c27c019e624c0c86a38eb6c785f5\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f675c27c019e624c0c86a38eb6c785f5\workspace\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\07479988c9551d738408c9e893a9896c\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\07479988c9551d738408c9e893a9896c\workspace\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6ab94f5f36c94642a604db814d9871ea\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6ab94f5f36c94642a604db814d9871ea\workspace\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\fbff27b60ae620396857c656985dda41\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\fbff27b60ae620396857c656985dda41\workspace\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\5d203185fbf774a061f049b7cefc8b17\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\5d203185fbf774a061f049b7cefc8b17\workspace\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\4fd4d6544797aa23538fb67120971652\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\4fd4d6544797aa23538fb67120971652\workspace\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ae8cfc7576afec44db139d7fccc1373a\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ae8cfc7576afec44db139d7fccc1373a\workspace\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\33a3f795756b0697d64a2ec27e403353\workspace\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\33a3f795756b0697d64a2ec27e403353\workspace\transformed\browser-1.4.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\0866f77bed04249c9ee55af4d40c95bd\workspace\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\0866f77bed04249c9ee55af4d40c95bd\workspace\transformed\jetified-core-ktx-1.13.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\5796bca3994bf29f391e912472630bbe\workspace\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\5796bca3994bf29f391e912472630bbe\workspace\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ccaf4bf782f3388b9d32ded967df0240\workspace\transformed\jetified-googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ccaf4bf782f3388b9d32ded967df0240\workspace\transformed\jetified-googleid-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\2ccf38031671e049f0c85052af629461\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\2ccf38031671e049f0c85052af629461\workspace\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ecddfa81fed2d23521ca6c3a5c4967f1\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\ecddfa81fed2d23521ca6c3a5c4967f1\workspace\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\47064b7b3b8012cca14fcba311f6e004\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\47064b7b3b8012cca14fcba311f6e004\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\cec19544da5666f873d40646a31ee748\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\cec19544da5666f873d40646a31ee748\workspace\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\db9e4e91c11b7dea484ed26e6ecf03f9\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\db9e4e91c11b7dea484ed26e6ecf03f9\workspace\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\1e54d6bdce08690cb5f37ee11a6fd6ac\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\1e54d6bdce08690cb5f37ee11a6fd6ac\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a3089458e9884148bb07cdf3041b7\workspace\transformed\jetified-firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:18.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a3089458e9884148bb07cdf3041b7\workspace\transformed\jetified-firebase-components-18.0.0\AndroidManifest.xml:18:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f99d3ff133f91f7ee88c9037e8587e5b\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\f99d3ff133f91f7ee88c9037e8587e5b\workspace\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\92ce54064b25447d9cd813da40c4c3b4\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\92ce54064b25447d9cd813da40c4c3b4\workspace\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\d355f83afba51c60299d74210541bca7\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\d355f83afba51c60299d74210541bca7\workspace\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e453ee8c3f3829225f11cb30bd66eb99\workspace\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e453ee8c3f3829225f11cb30bd66eb99\workspace\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\fcd3e6cfdf75ebf7946b0bb0936ba8c3\workspace\transformed\jetified-grpc-android-1.57.2\AndroidManifest.xml:5:5-44
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\fcd3e6cfdf75ebf7946b0bb0936ba8c3\workspace\transformed\jetified-grpc-android-1.57.2\AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\55deb4399338a16313104454642f43dd\workspace\transformed\jetified-protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.firebase:protolite-well-known-types:18.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\55deb4399338a16313104454642f43dd\workspace\transformed\jetified-protolite-well-known-types-18.0.0\AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\Acer Nitro V15\Downloads\e-raqib-firebase\eraqib-fixed\app\src\main\AndroidManifest.xml
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:8:9-14:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:14:9-23:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:10:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:9:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.ktx.FirebaseAuthLegacyRegistrar
+ADDED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:11:13-13:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:13:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth-ktx:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\6f1a78e368a0edc14c434a21868e0418\workspace\transformed\jetified-firebase-auth-ktx-23.0.0\AndroidManifest.xml:12:17-119
+uses-permission#android.permission.INTERNET
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:11:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\91059272f1f3e78d171b4cdfaa511d29\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\91059272f1f3e78d171b4cdfaa511d29\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:25:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:10:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\91059272f1f3e78d171b4cdfaa511d29\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\91059272f1f3e78d171b4cdfaa511d29\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:8:5-79
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\fcd3e6cfdf75ebf7946b0bb0936ba8c3\workspace\transformed\jetified-grpc-android-1.57.2\AndroidManifest.xml:7:5-79
+MERGED from [io.grpc:grpc-android:1.57.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\fcd3e6cfdf75ebf7946b0bb0936ba8c3\workspace\transformed\jetified-grpc-android-1.57.2\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:26:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:53:13-63:29
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:23.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\56d311ecac7bd11a7ab7ea9d9647c8bd\workspace\transformed\jetified-firebase-auth-23.0.0\AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.firestore.ktx.FirebaseFirestoreLegacyRegistrar
+ADDED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore-ktx:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7caf6922b7891ba039c85cd2779ce9b2\workspace\transformed\jetified-firebase-firestore-ktx-25.0.0\AndroidManifest.xml:13:17-129
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirebaseFirestoreKtxRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:17:13-19:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:19:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:18:17-122
+meta-data#com.google.firebase.components:com.google.firebase.firestore.FirestoreRegistrar
+ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-firestore:25.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b5a467a442652c45f8d709eee56ec82b\workspace\transformed\jetified-firebase-firestore-25.0.0\AndroidManifest.xml:21:17-111
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7b84bf4c87cfd6e13d5121b21d7e680b\workspace\transformed\jetified-credentials-play-services-auth-1.2.0-rc01\AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e8f8255afa0ee747077cd0b1d5a20121\workspace\transformed\jetified-play-services-auth-20.7.0\AndroidManifest.xml:34:13-89
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b9b2dd66e30dcb293756898efdcd96e8\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b9b2dd66e30dcb293756898efdcd96e8\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b9b2dd66e30dcb293756898efdcd96e8\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\b9b2dd66e30dcb293756898efdcd96e8\workspace\transformed\jetified-play-services-base-18.0.1\AndroidManifest.xml:20:19-85
+meta-data#com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar
+ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common-ktx:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\718f5315a59faeeb0a75c6ac81c65c5a\workspace\transformed\jetified-firebase-common-ktx-21.0.0\AndroidManifest.xml:13:17-116
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:21.0.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28c5ff4c7f107943518fa4331423f8fd\workspace\transformed\jetified-firebase-common-21.0.0\AndroidManifest.xml:36:17-109
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\91059272f1f3e78d171b4cdfaa511d29\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.4.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\91059272f1f3e78d171b4cdfaa511d29\workspace\transformed\jetified-recaptcha-18.4.0\AndroidManifest.xml:9:22-95
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\47064b7b3b8012cca14fcba311f6e004\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\47064b7b3b8012cca14fcba311f6e004\workspace\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\e6c18865fb497d1b137ff67b3d6273fe\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\17beb7fefa9e016d0b1a0548d854e583\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7c80d3b7df5566ce576a0338af959149\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7c80d3b7df5566ce576a0338af959149\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.3.0] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\7c80d3b7df5566ce576a0338af959149\workspace\transformed\jetified-play-services-basement-18.3.0\AndroidManifest.xml:22:13-58
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+permission#com.example.e_raqib.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+uses-permission#com.example.e_raqib.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\bfb8215dd127d7df2cd5f0eb6c7b555a\workspace\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Acer Nitro V15\.gradle\caches\9.3.1\transforms\28b99c6aeee06150417a51adaa11275a\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
